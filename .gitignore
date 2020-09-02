@@ -4,7 +4,6 @@ android/key.properties
 _Store
 .atom/
 .idea/
-.vscode/
 
 .packages
 .pub/
@@ -41,3 +40,5 @@ build/
 .DS_Store
 
 core/lib/src/tmdb_config.dart
+config.bat
+node_modules
